@@ -20,7 +20,7 @@ Téléchargez Bouclier PC **uniquement depuis cette page**. Une copie trouvée a
 ## ✨ Fonctions
 
 - **Analyse antivirus** avec le moteur ClamAV, et quarantaine des fichiers dangereux
-- **Protection web** : DNS protecteur (Quad9, Cloudflare, AdGuard) et liste de sites dangereux bloqués
+- **Protection web** : DNS protecteur (Cloudflare, AdGuard) et liste de sites dangereux bloqués
 - **Contrôle parental** : blocage des sites pour adultes et recherche sécurisée forcée sur Google, Bing, YouTube et DuckDuckGo, avec une liste de sites que vous autorisez
 - **Blocage des publicités** avec AdGuard Famille
 - **Anti-arnaque** : alerte quand un programme de prise de contrôle à distance démarre, et protection contre les faux CAPTCHA
@@ -41,7 +41,7 @@ Certaines fonctions contactent des services extérieurs, **seulement quand vous 
 
 | Fonction | Ce qui est envoyé | À qui |
 |---|---|---|
-| Protection web / contrôle parental | Les noms des sites que vous visitez (demandes DNS) | Le DNS que vous choisissez : Quad9, Cloudflare ou AdGuard |
+| Protection web / contrôle parental | Les noms des sites que vous visitez (demandes DNS) | Le DNS que vous choisissez : Cloudflare ou AdGuard |
 | Liste de blocage | Rien : la liste est téléchargée | GitHub (liste StevenBlack) |
 | Vérifier une adresse e-mail | L'adresse e-mail vérifiée | XposedOrNot |
 | Vérifier un mot de passe | Seulement les 5 premiers caractères d'une empreinte du mot de passe, jamais le mot de passe lui-même | Have I Been Pwned |
@@ -71,7 +71,7 @@ Bouclier PC utilise ces logiciels libres, que nous remercions :
 - **ClamAV** (installé séparément, si vous le choisissez) : GPL 2.0
 - **WireGuard** (installé séparément, si vous le choisissez) : GPL 2.0 / MIT
 
-Les marques citées (Windows, Google, Cloudflare, AdGuard, Quad9…) appartiennent à leurs propriétaires respectifs.
+Les marques citées (Windows, Google, Cloudflare, AdGuard…) appartiennent à leurs propriétaires respectifs.
 
 ## 👤 Auteur
 
